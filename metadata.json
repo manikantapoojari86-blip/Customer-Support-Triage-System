@@ -1,0 +1,6 @@
+{
+  "name": "SupportTriage AI",
+  "description": "AI-powered customer support ticket triage system using React, Python FastAPI, Pydantic, SQLite, Chart.js, and Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
